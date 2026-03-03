@@ -1,0 +1,130 @@
+/* Reset simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Cores do tema - Tennis Shop */
+:root {
+    --bg: #ffffff;          /* fundo claro */
+    --fg: #333333;          /* texto escuro */
+    --accent: #7DBE31;      /* verde grama */
+    --accent-light: #F0E317;/* amarelo bola */
+    --border: #E5E5E5;      /* separadores */
+}
+
+/* Corpo */
+body {
+    background-color: var(--bg);
+    color: var(--fg);
+    padding-bottom: 60px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--fg);
+}
+
+/* Cartões de produtos */
+.product-card {
+    background-color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.product-card img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--accent);
+}
+
+/* Botão primário */
+.btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+.btn-primary:hover {
+    background-color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+/* Navbar */
+.navbar {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+}
+.navbar .navbar-brand {
+    color: var(--accent) !important;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+.navbar .nav-link {
+    color: var(--fg);
+    font-weight: 500;
+}
+.navbar .nav-link:hover {
+    color: var(--accent);
+}
+
+/* Rodapé */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background-color: #f8f8f8;
+    color: var(--fg);
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border);
+}
+
+/* Cards de pedidos */
+.order-container {
+    background-color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: var(--fg);
+}
+.order-item strong {
+    color: var(--accent);
+}
+
+.order-header {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 10px;
+    color: var(--fg);
+}
+
+.order-status {
+    font-weight: bold;
+    color: var(--accent);
+    margin-top: 15px;
+}
